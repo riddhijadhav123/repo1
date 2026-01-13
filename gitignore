@@ -1,7 +1,7 @@
 # Dependencies
 **/node_modules
 
-# Environment variables
+# Environment variables (security)
 **/.env
 
 # Logs
@@ -13,11 +13,12 @@ yarn-error.log*
 # Build outputs
 build/
 dist/
+client/build/
 
 # OS files
 .DS_Store
 Thumbs.db
 
-# Editors
+# Editor files
 .vscode/
 .idea/
